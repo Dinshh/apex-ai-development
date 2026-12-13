@@ -1,0 +1,65 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Oracle wallet and security files
+wallet/
+wallets/
+Wallet_*.zip
+*.sso
+*.p12
+*.jks
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+
+# Local IDE settings
+.vscode/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+# Only the sanitized default may be published
+apps/**/deployments/*
+!apps/**/deployments/default.json
+.local/
+private-deployments/
+exports/private/
+*.dpapi
+
+# Oracle connections, credentials and wallets
+tnsnames.ora
+sqlnet.ora
+ldap.ora
+connections.json
+credentials.*
+*.pfx
+*.pkcs12
+*.kdb
+*.ewallet
+*.keystore
+[Ww]allet*.zip
+*.kdbx
+
+# Database backups
+backups/
+*.dmp
+*.dmp.gz
+*.exp
+*.bkp
+*.sql.gz
+
+# Local Docker configuration and secret mounts
+secrets/
+docker-secrets/
+docker-compose.override.y*ml
+compose.override.y*ml
+*.env
